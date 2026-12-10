@@ -1,5 +1,7 @@
 Andrea Ficarra, senior software developer at Sirius in Turin. I work mainly in C# and .NET, in Rust and C on my own projects.
 
+**Projects**
+
 - [SimRig](https://github.com/Adiakys/SimRig), sim-racing wheels and pedals on Linux, in Rust
 - [OtlpDashboard](https://github.com/Adiakys/OtlpDashboard), self-hosted OpenTelemetry dashboard in .NET
 - [AnyMediator](https://github.com/Adiakys/AnyMediator), a free MediatR alternative
